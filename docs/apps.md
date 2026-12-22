@@ -63,6 +63,7 @@
 |  [th-ch/youtube-music](https://github.com/th-ch/youtube-music/)  |  docs/readme/README-ja.md  |  [#3180](https://github.com/th-ch/youtube-music/pull/3180)  |
 |  [tiny-craft/tiny-rdm](https://github.com/tiny-craft/tiny-rdm/)  |  README_ja.md  |  [#335](https://github.com/tiny-craft/tiny-rdm/pull/335)  |
 |  [tw93/Pake](https://github.com/tw93/Pake/)  |  README_JP.md  |  [#723](https://github.com/tw93/Pake/pull/723)  |
+|  [wanvfx/ProxyNodeHub](https://github.com/wanvfx/ProxyNodeHub/)  |  README.ja.md  |  [#6](https://github.com/wanvfx/ProxyNodeHub/pull/6)  |
 |  [wlmosv-png/wpaforge](https://github.com/wlmosv-png/wpaforge/)  |  README_JA.md  |  [#3](https://github.com/wlmosv-png/wpaforge/pull/3)  |
 |  [wquguru/cicada](https://github.com/wquguru/cicada/)  |  README.ja.md  |  [#8](https://github.com/wquguru/cicada/pull/8)  |
 |  [ybblab/Jiumi](https://github.com/ybblab/Jiumi/)  |  README.ja.md  |  [#11](https://github.com/ybblab/Jiumi/pull/11)  |
