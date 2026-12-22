@@ -7,11 +7,11 @@ I translate various files into Japanese. If you reach out via an [issue](https:/
 | ---- | ---- | ---- |
 |  AI / ML  |  255  |  [View](docs/ai-ml.md)  |
 |  Web  |  27  |  [View](docs/web.md)  |
-|  DevTools  |  64  |  [View](docs/devtools.md)  |
+|  DevTools  |  65  |  [View](docs/devtools.md)  |
 |  Cloud / Infrastructure  |  39  |  [View](docs/cloud-infra.md)  |
 |  Apps  |  69  |  [View](docs/apps.md)  |
 |  Misc  |  29  |  [View](docs/misc.md)  |
-|  **Total**  |  **483**  |    |
+|  **Total**  |  **484**  |    |
 
 ### Repositories whose README I translated in the past
 - [eltociear/OSSDocumentsTranslate](https://github.com/eltociear/OSSDocumentsTranslate)
