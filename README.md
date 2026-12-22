@@ -10,8 +10,8 @@ I translate various files into Japanese. If you reach out via an [issue](https:/
 |  DevTools  |  64  |  [View](docs/devtools.md)  |
 |  Cloud / Infrastructure  |  39  |  [View](docs/cloud-infra.md)  |
 |  Apps  |  68  |  [View](docs/apps.md)  |
-|  Misc  |  28  |  [View](docs/misc.md)  |
-|  **Total**  |  **480**  |    |
+|  Misc  |  29  |  [View](docs/misc.md)  |
+|  **Total**  |  **481**  |    |
 
 ### Repositories whose README I translated in the past
 - [eltociear/OSSDocumentsTranslate](https://github.com/eltociear/OSSDocumentsTranslate)

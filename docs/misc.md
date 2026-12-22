@@ -23,6 +23,7 @@
 |  [sipeed/NanoKVM](https://github.com/sipeed/NanoKVM/)  |  README_JA.md<br>server/README_JA.md<br>web/README_JA.md  |  [#1303](https://github.com/sipeed/NanoKVM/pull/202)  |
 |  [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide/)  |  README_JA.md  |  [#2872](https://github.com/Snailclimb/JavaGuide/pull/2872)  |
 |  [subframe7536/maple-font](https://github.com/subframe7536/maple-font/)  |  README_JA.md  |  [#394](https://github.com/subframe7536/maple-font/pull/394)  |
+|  [szarkans/gamble-with-claude-code](https://github.com/szarkans/gamble-with-claude-code/)  |  README.ja.md  |  [#2](https://github.com/szarkans/gamble-with-claude-code/pull/2)  |
 |  [tonsky/FiraCode](https://github.com/tonsky/FiraCode/)  |  README_JA.md  |  [#1537](https://github.com/tonsky/FiraCode/pull/1537)  |
 |  [UfoMiao/zcf](https://github.com/UfoMiao/zcf/)  |  README_ja-JP.md  |  [#72](https://github.com/UfoMiao/zcf/pull/72)  |
 |  [YuJunZhiXue/dsh-purge](https://github.com/YuJunZhiXue/dsh-purge/)  |  README.ja.md  |  [#178](https://github.com/YuJunZhiXue/dsh-purge/pull/178)  |
