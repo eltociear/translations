@@ -149,7 +149,7 @@
 |  [nanocoai/nanoclaw](https://github.com/nanocoai/nanoclaw/)  |  README_ja.md  |  [#1230](https://github.com/nanocoai/nanoclaw/pull/1230)  |
 |  [Narcooo/inkos](https://github.com/Narcooo/inkos/)  |  README.ja.md  |  [#106](https://github.com/Narcooo/inkos/pull/106)  |
 |  [nearai/ironclaw](https://github.com/nearai/ironclaw/)  |  README.ja.md  |  [#1306](https://github.com/nearai/ironclaw/pull/1306)  |
-|  [neavo/LinguaGacha](https://github.com/nneavo/LinguaGacha/)  |  README_JP.md  |  [#29](https://github.com/neavo/LinguaGacha/pull/29)  |
+|  [neavo/LinguaGacha](https://github.com/neavo/LinguaGacha/)  |  README_JP.md  |  [#29](https://github.com/neavo/LinguaGacha/pull/29)  |
 |  [Neko3000/deepseek-whalechan](https://github.com/Neko3000/deepseek-whalechan/)  |  README.ja.md  |  [#1](https://github.com/Neko3000/deepseek-whalechan/pull/1)  |
 |  [netease-youdao/QAnything](https://github.com/netease-youdao/QAnything/)  |  README_jp.md  |  [#374](https://github.com/netease-youdao/QAnything/pull/374)  |
 |  [nexu-io/open-design](https://github.com/nexu-io/open-design/)  |  QUICKSTART.ja-JP.md  |  [#309](https://github.com/nexu-io/open-design/pull/309)  |
@@ -212,7 +212,7 @@
 |  [tencentmusic/supersonic](https://github.com/tencentmusic/supersonic/)  |  README_JP.md  |  [#1177](https://github.com/tencentmusic/supersonic/pull/1177)  |
 |  [TEN-framework/TEN-Agent](https://github.com/TEN-framework/TEN-Agent/)  |  docs/readmes/README-JP.md  |  [#192](https://github.com/TEN-framework/TEN-Agent/pull/192)  |
 |  [THUDM/CodeGeeX2](https://github.com/THUDM/CodeGeeX2/)  |  README_JA.md  |  [#22](https://github.com/THUDM/CodeGeeX2/pull/22)  |
-|  [THUDM/CodeGeeX4](https://github.com/THUDM/CodeGeeX4/)  |  README_ja.md  |  [#22](https://github.com/THUDM/CodeGeeX4/pull/51)  |
+|  [THUDM/CodeGeeX4](https://github.com/THUDM/CodeGeeX4/)  |  README_ja.md  |  [#51](https://github.com/THUDM/CodeGeeX4/pull/51)  |
 |  [THUDM/CogVideo](https://github.com/THUDM/CogVideo/)  |  README_ja.md<br>sat/README_ja.md<br>tools/caption/README_ja.md  |  [#76](https://github.com/THUDM/CogVideo/pull/76)  |
 |  [THUDM/CogView4](https://github.com/THUDM/CogView4/)  |  README_ja.md  |  [#26](https://github.com/THUDM/CogView4/pull/26)  |
 |  [thunlp/ProactiveAgent](https://github.com/thunlp/ProactiveAgent/)  | README_ja.md<br>agent/README_ja.md<br>dataset/README_ja.md<br>eval/README_ja.md<br>gym/README_ja.md  |  [#11](https://github.com/thunlp/ProactiveAgent/pull/11)  |
